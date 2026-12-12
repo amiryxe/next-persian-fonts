@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+### Added
+- **Dastkhat** (دستخط) by Dastyar / Alireza Eskandari (dastyar-io/dastkhat-font, v1.220), OFL-1.1, derived from Vazirmatn (OFL) and Roboto (Apache-2.0): `next-persian-fonts/dastkhat` (`dastkhat`, variable wght 100–900, Latin digits) and `dastkhat-fd` (`dastkhatFD`, FaNum Persian digits), plus `css/dastkhat.css` and `css/dastkhat-fd.css`. Shipped as the authors' unmodified WOFF2 from `Webfonts/fonts/`. Existing exports are unchanged.
+
 ## 1.5.0 (2026-10-23)
 
 Nothing changes for existing imports: every existing export, CSS file and generated `next/font` call is the same as in 1.4.0.

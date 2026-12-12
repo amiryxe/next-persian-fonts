@@ -29,6 +29,8 @@ See [FONTS.md](./FONTS.md) for the full list of fonts, versions, licenses, sourc
   Noto Sans Arabic, Noto Kufi Arabic, Noto Nastaliq Urdu, IBM Plex Sans Arabic, Amiri, Harmattan,
   Scheherazade New, Lateef, Katibeh, Aref Ruqaa, Rubik, Jomhuria, El Messiri, Changa,
   Baloo Bhaijaan 2, Cairo)
+- OFL 1.1, derived from Vazirmatn (OFL) with Latin glyphs from Roboto (Apache 2.0): Dastkhat
+  (Dastyar / Alireza Eskandari). The upstream `OFL.txt` is shipped in each Dastkhat folder.
 - OFL 1.1 (Arabic glyphs) + Bitstream Vera / Apache 2.0 (Latin glyphs): Samim, Shabnam, Gandom
 - Bitstream Vera license + public domain changes (+ Apache 2.0 Latin glyphs for Tanha): Tanha, Vazir Code
 

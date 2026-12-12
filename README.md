@@ -33,7 +33,7 @@
 
 ### ویژگی‌ها
 
-- **۴۴ خانوادهٔ فونت فارسی** و ۶۲ نسخهٔ آماده: وزیرمتن، استعداد، ساحل، صمیم، شبنم، میخک، آراد، پرستو، گندم، تنها، وزیر کد، بهداد، نیکا، سپهر، سورنا، گنجنامه، شهاب، ناهید، نرمال سنس، آریو، رویین، نقطه و ۲۲ فونت فارسی Google Fonts مثل لاله‌زار، نوتو نسخ، نوتو نستعلیق، امیری و بدین.
+- **۴۵ خانوادهٔ فونت فارسی** و ۶۴ نسخهٔ آماده: وزیرمتن، استعداد، ساحل، صمیم، شبنم، میخک، آراد، پرستو، گندم، تنها، وزیر کد، بهداد، نیکا، سپهر، سورنا، گنجنامه، شهاب، ناهید، نرمال سنس، آریو، رویین، نقطه، دستخط و ۲۲ فونت فارسی Google Fonts مثل لاله‌زار، نوتو نسخ، نوتو نستعلیق، امیری و بدین.
 - **کاملاً آفلاین:** فایل فونت‌ها داخل پکیج است؛ build و سایت شما به گوگل یا CDN وابسته نیست.
 - **بدون پرش صفحه (CLS):** بارگذاری با `next/font/local`، پیش‌بارگذاری خودکار و `font-display: swap`.
 - **فقط همان فونتی که ایمپورت می‌کنید** در خروجی می‌آید (هر فونت مسیر جداگانه دارد).
@@ -388,6 +388,7 @@ Usage · استفاده: `import { <Export> } from 'next-persian-fonts/<import>'
 | **Ario**<br>آریو | Mohamad Darvishi | `ario`<br>`ario-fd` | `ario`<br>`arioFD` ¹ | 400 | OFL-1.1 |
 | **Rooyin**<br>رویین | Mohamad Darvishi | `rooyin`<br>`rooyin-fd` | `rooyin`<br>`rooyinFD` ¹ | 400, 700 | OFL-1.1 |
 | **Noqte**<br>نقطه | Mehdi Sadeghi | `noqte` | `noqte` | 500 | OFL-1.1 |
+| **Dastkhat**<br>دستخط | Dastyar (Alireza Eskandari) | `dastkhat`<br>`dastkhat-fd` | `dastkhat`<br>`dastkhatFD` ¹ | 100–900 variable | OFL-1.1 + Apache-2.0 |
 
 ### Google Fonts, bundled offline · فونت‌های Google Fonts (آفلاین)
 
@@ -420,7 +421,7 @@ Usage · استفاده: `import { <Export> } from 'next-persian-fonts/<import>'
 
 <p dir="rtl">¹ نسخهٔ ارقام فارسی (FD): ارقام لاتین هم فارسی نمایش داده می‌شوند.</p>
 
-Vera = Bitstream Vera license (Latin glyphs), PD = public domain changes. Versions, sources and file changes: **[FONTS.md](https://github.com/amiryxe/next-persian-fonts/blob/main/src/next-persian-fonts/FONTS.md)**.
+Vera = Bitstream Vera license (Latin glyphs), PD = public domain changes. Dastkhat is OFL-1.1, derived from Vazirmatn (OFL) with Latin glyphs from Roboto (Apache-2.0). Versions, sources and file changes: **[FONTS.md](https://github.com/amiryxe/next-persian-fonts/blob/main/src/next-persian-fonts/FONTS.md)**.
 
 ---
 
@@ -433,7 +434,7 @@ Missing a font? Suggest it with the [font request form](https://github.com/amiry
 
 ### Features
 
-- **44 Persian font families**, 62 ready-to-use exports: Vazirmatn, Estedad, Sahel, Samim, Shabnam, Mikhak, Arad, Parastoo, Gandom, Tanha, Vazir Code, Behdad, Nika, Sepehr, Sorena, Ganjnameh, Shahab, Nahid, Normal Sans, Ario, Rooyin, Noqte, plus 22 Persian-capable Google Fonts (Lalezar, Noto Naskh/Sans/Kufi Arabic, Noto Nastaliq Urdu, Amiri, IBM Plex Sans Arabic, …).
+- **45 Persian font families**, 64 ready-to-use exports: Vazirmatn, Estedad, Sahel, Samim, Shabnam, Mikhak, Arad, Parastoo, Gandom, Tanha, Vazir Code, Behdad, Nika, Sepehr, Sorena, Ganjnameh, Shahab, Nahid, Normal Sans, Ario, Rooyin, Noqte, Dastkhat, plus 22 Persian-capable Google Fonts (Lalezar, Noto Naskh/Sans/Kufi Arabic, Noto Nastaliq Urdu, Amiri, IBM Plex Sans Arabic, …).
 - **Fully offline:** font files ship inside the package; your build and site never depend on Google or a CDN.
 - **No layout shift:** loaded with `next/font/local`, preloaded automatically, `font-display: swap`.
 - **Only what you import** ends up in your build (one subpath per font).
