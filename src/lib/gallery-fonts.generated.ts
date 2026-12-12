@@ -338,6 +338,22 @@ export const noqte = localFont({
   preload: false,
 })
 
+export const dastkhat = localFont({
+  src: [
+    { path: '../next-persian-fonts/dastkhat/Dastkhat-VF.woff2', weight: '100 900', style: 'normal' },
+  ],
+  display: 'swap',
+  preload: false,
+})
+
+export const dastkhatFD = localFont({
+  src: [
+    { path: '../next-persian-fonts/dastkhat-fd/Dastkhat-FD-VF.woff2', weight: '100 900', style: 'normal' },
+  ],
+  display: 'swap',
+  preload: false,
+})
+
 export const lalezar = localFont({
   src: [
     { path: '../next-persian-fonts/lalezar/Lalezar-Regular.woff2', weight: '400', style: 'normal' },

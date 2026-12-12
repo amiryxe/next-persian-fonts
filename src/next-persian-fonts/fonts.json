@@ -1117,6 +1117,51 @@
       ]
     },
     {
+      "id": "dastkhat",
+      "name": "Dastkhat",
+      "nameFa": "دستخط",
+      "designer": "Dastyar (Alireza Eskandari)",
+      "category": "sans-serif",
+      "repo": "dastyar-io/dastkhat-font",
+      "version": "1.220",
+      "ref": "v1.220",
+      "license": "OFL-1.1 (derived from Vazirmatn) + Apache-2.0 (Roboto Latin)",
+      "licenseFile": {
+        "from": "OFL.txt",
+        "to": "OFL.txt"
+      },
+      "variants": [
+        {
+          "subpath": "dastkhat",
+          "export": "dastkhat",
+          "cssVariable": "--font-dastkhat",
+          "digits": "latin",
+          "description": "Dastkhat variable font (wght 100-900), Latin digits. By Dastyar / Alireza Eskandari, derived from Vazirmatn (OFL) and Roboto (Apache-2.0).",
+          "files": [
+            {
+              "from": "Webfonts/fonts/Dastkhat-Variable.woff2",
+              "to": "Dastkhat-VF.woff2",
+              "weight": "100 900"
+            }
+          ]
+        },
+        {
+          "subpath": "dastkhat-fd",
+          "export": "dastkhatFD",
+          "cssVariable": "--font-dastkhat-fd",
+          "digits": "persian",
+          "description": "Dastkhat FaNum variable font with Persian digits (wght 100-900).",
+          "files": [
+            {
+              "from": "Webfonts/fonts/DastkhatFaNum-Variable.woff2",
+              "to": "Dastkhat-FD-VF.woff2",
+              "weight": "100 900"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "lalezar",
       "name": "Lalezar",
       "nameFa": "لاله‌زار",

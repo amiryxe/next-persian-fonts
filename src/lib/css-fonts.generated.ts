@@ -41,6 +41,8 @@ export const cssFonts: Record<string, { file: string; family: string; className:
   rooyin: { file: 'rooyin.css', family: 'Rooyin', className: 'font-rooyin', variable: '--font-rooyin' },
   rooyinFD: { file: 'rooyin-fd.css', family: 'Rooyin FD', className: 'font-rooyin-fd', variable: '--font-rooyin-fd' },
   noqte: { file: 'noqte.css', family: 'Noqte', className: 'font-noqte', variable: '--font-noqte' },
+  dastkhat: { file: 'dastkhat.css', family: 'Dastkhat', className: 'font-dastkhat', variable: '--font-dastkhat' },
+  dastkhatFD: { file: 'dastkhat-fd.css', family: 'Dastkhat FD', className: 'font-dastkhat-fd', variable: '--font-dastkhat-fd' },
   lalezar: { file: 'lalezar.css', family: 'Lalezar', className: 'font-lalezar', variable: '--font-lalezar' },
   markaziText: { file: 'markazi-text.css', family: 'Markazi Text', className: 'font-markazi-text', variable: '--font-markazi-text' },
   mirza: { file: 'mirza.css', family: 'Mirza', className: 'font-mirza', variable: '--font-mirza' },

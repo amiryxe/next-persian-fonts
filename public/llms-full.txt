@@ -1,6 +1,6 @@
 # next-persian-fonts
 
-> 44 free Persian (Farsi) font families for Next.js, bundled inside the npm package for offline use. Also ships plain CSS for Vite, Astro, Gatsby and HTML.
+> 45 free Persian (Farsi) font families for Next.js, bundled inside the npm package for offline use. Also ships plain CSS for Vite, Astro, Gatsby and HTML.
 
 Package: `next-persian-fonts` v1.5.0
 Demo: https://amiryxe.github.io/next-persian-fonts/
@@ -380,6 +380,17 @@ Designer: Mehdi Sadeghi · display · OFL-1.1
 Recommended: `import { noqte } from 'next-persian-fonts/noqte'`
 
 CSS (Vite, Astro, Gatsby, HTML): `import 'next-persian-fonts/css/noqte.css'`
+
+### دستخط — Dastkhat
+
+Designer: Dastyar (Alireza Eskandari) · sans-serif · OFL-1.1 (derived from Vazirmatn) + Apache-2.0 (Roboto Latin)
+
+Recommended: `import { dastkhat } from 'next-persian-fonts/dastkhat'`
+
+CSS (Vite, Astro, Gatsby, HTML): `import 'next-persian-fonts/css/dastkhat.css'`
+
+Other exports:
+- `dastkhatFD` from `next-persian-fonts/dastkhat-fd` — Persian digits
 
 ### لاله‌زار — Lalezar
 
