@@ -2026,6 +2026,184 @@
       ]
     },
     {
+      "id": "firjar",
+      "name": "Firjar",
+      "nameFa": "فرجار",
+      "designer": "Yazeed Omar",
+      "category": "sans-serif",
+      "repo": "google/fonts",
+      "googleFontsDir": "firjar",
+      "googleFonts": true,
+      "version": "2.971",
+      "ref": "ba5b6e57f9ba58c967fbe54dafb5eaa12fcc77c9",
+      "license": "OFL-1.1",
+      "licenseFile": {
+        "from": "ofl/firjar/OFL.txt",
+        "to": "OFL.txt"
+      },
+      "modification": "Converted to WOFF2 and subset to Arabic + Latin characters (the license has no Reserved Font Name for this font name).",
+      "variants": [
+        {
+          "subpath": "firjar",
+          "export": "firjar",
+          "cssVariable": "--font-firjar",
+          "digits": "latin",
+          "description": "Firjar variable font (wght 100-800; width axis pinned to normal).",
+          "files": [
+            {
+              "from": "ofl/firjar/Firjar[wdth,wght].ttf",
+              "to": "Firjar-VF.woff2",
+              "weight": "100 800",
+              "subset": "arabic-latin",
+              "pinAxes": {
+                "wdth": 100
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "alyamama",
+      "name": "Alyamama",
+      "nameFa": "الیمامه",
+      "designer": "Yazeed Omar",
+      "category": "serif",
+      "repo": "google/fonts",
+      "googleFontsDir": "alyamama",
+      "googleFonts": true,
+      "version": "1.213",
+      "ref": "ba5b6e57f9ba58c967fbe54dafb5eaa12fcc77c9",
+      "license": "OFL-1.1",
+      "licenseFile": {
+        "from": "ofl/alyamama/OFL.txt",
+        "to": "OFL.txt"
+      },
+      "modification": "Converted to WOFF2 and subset to Arabic + Latin characters (the license has no Reserved Font Name for this font name).",
+      "variants": [
+        {
+          "subpath": "alyamama",
+          "export": "alyamama",
+          "cssVariable": "--font-alyamama",
+          "digits": "latin",
+          "description": "Alyamama variable font (wght 300-900).",
+          "files": [
+            {
+              "from": "ofl/alyamama/Alyamama[wght].ttf",
+              "to": "Alyamama-VF.woff2",
+              "weight": "300 900",
+              "subset": "arabic-latin"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "playpen-sans-arabic",
+      "name": "Playpen Sans Arabic",
+      "nameFa": "پلی‌پن سنس عربی",
+      "designer": "TypeTogether, Azza Alameddine, Laura Meseguer, Veronika Burian, José Scaglione",
+      "category": "sans-serif",
+      "repo": "google/fonts",
+      "googleFontsDir": "playpensansarabic",
+      "googleFonts": true,
+      "version": "2.000",
+      "ref": "ba5b6e57f9ba58c967fbe54dafb5eaa12fcc77c9",
+      "license": "OFL-1.1",
+      "licenseFile": {
+        "from": "ofl/playpensansarabic/OFL.txt",
+        "to": "OFL.txt"
+      },
+      "modification": "Converted to WOFF2 and subset to Arabic + Latin characters (the license has no Reserved Font Name for this font name).",
+      "variants": [
+        {
+          "subpath": "playpen-sans-arabic",
+          "export": "playpenSansArabic",
+          "cssVariable": "--font-playpen-sans-arabic",
+          "digits": "latin",
+          "description": "Playpen Sans Arabic variable font (wght 100-800).",
+          "files": [
+            {
+              "from": "ofl/playpensansarabic/PlaypenSansArabic[wght].ttf",
+              "to": "PlaypenSansArabic-VF.woff2",
+              "weight": "100 800",
+              "subset": "arabic-latin"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "alan-sans",
+      "name": "Alan Sans",
+      "nameFa": "آلن سنس",
+      "designer": "Raphaël Ronot, Samar Zureik",
+      "category": "sans-serif",
+      "repo": "google/fonts",
+      "googleFontsDir": "alansans",
+      "googleFonts": true,
+      "version": "1.100",
+      "ref": "ba5b6e57f9ba58c967fbe54dafb5eaa12fcc77c9",
+      "license": "OFL-1.1",
+      "licenseFile": {
+        "from": "ofl/alansans/OFL.txt",
+        "to": "OFL.txt"
+      },
+      "modification": "Converted to WOFF2 and subset to Arabic + Latin characters (the license has no Reserved Font Name for this font name).",
+      "variants": [
+        {
+          "subpath": "alan-sans",
+          "export": "alanSans",
+          "cssVariable": "--font-alan-sans",
+          "digits": "latin",
+          "description": "Alan Sans variable font (wght 300-900).",
+          "files": [
+            {
+              "from": "ofl/alansans/AlanSans[wght].ttf",
+              "to": "AlanSans-VF.woff2",
+              "weight": "300 900",
+              "subset": "arabic-latin"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "google-sans",
+      "name": "Google Sans",
+      "nameFa": "گوگل سنس",
+      "designer": "Google",
+      "category": "sans-serif",
+      "repo": "google/fonts",
+      "googleFontsDir": "googlesans",
+      "googleFonts": true,
+      "version": "14.000",
+      "ref": "ba5b6e57f9ba58c967fbe54dafb5eaa12fcc77c9",
+      "license": "OFL-1.1",
+      "licenseFile": {
+        "from": "ofl/googlesans/OFL.txt",
+        "to": "OFL.txt"
+      },
+      "modification": "Converted to WOFF2 and subset to Arabic + Latin characters (the license has no Reserved Font Name for this font name).",
+      "variants": [
+        {
+          "subpath": "google-sans",
+          "export": "googleSans",
+          "cssVariable": "--font-google-sans",
+          "digits": "latin",
+          "description": "Google Sans variable font (wght 400-700, plus GRAD and opsz axes). The italic file is omitted because it has no Persian/Arabic letters.",
+          "files": [
+            {
+              "from": "ofl/googlesans/GoogleSans[GRAD,opsz,wght].ttf",
+              "to": "GoogleSans-VF.woff2",
+              "weight": "400 700",
+              "subset": "arabic-latin"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "badeen-display",
       "name": "Badeen Display",
       "nameFa": "بدین",

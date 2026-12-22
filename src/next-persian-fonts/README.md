@@ -33,7 +33,7 @@
 
 ### ویژگی‌ها
 
-- **۴۵ خانوادهٔ فونت فارسی** و ۶۴ نسخهٔ آماده: وزیرمتن، استعداد، ساحل، صمیم، شبنم، میخک، آراد، پرستو، گندم، تنها، وزیر کد، بهداد، نیکا، سپهر، سورنا، گنجنامه، شهاب، ناهید، نرمال سنس، آریو، رویین، نقطه، دستخط و ۲۲ فونت فارسی Google Fonts مثل لاله‌زار، نوتو نسخ، نوتو نستعلیق، امیری و بدین.
+- **۵۰ خانوادهٔ فونت فارسی** و ۶۹ نسخهٔ آماده: وزیرمتن، استعداد، ساحل، صمیم، شبنم، میخک، آراد، پرستو، گندم، تنها، وزیر کد، بهداد، نیکا، سپهر، سورنا، گنجنامه، شهاب، ناهید، نرمال سنس، آریو، رویین، نقطه، دستخط و ۲۷ فونت فارسی Google Fonts مثل لاله‌زار، نوتو نسخ، نوتو نستعلیق، امیری، فرجار، گوگل سنس و بدین.
 - **کاملاً آفلاین:** فایل فونت‌ها داخل پکیج است؛ build و سایت شما به گوگل یا CDN وابسته نیست.
 - **بدون پرش صفحه (CLS):** بارگذاری با `next/font/local`، پیش‌بارگذاری خودکار و `font-display: swap`.
 - **فقط همان فونتی که ایمپورت می‌کنید** در خروجی می‌آید (هر فونت مسیر جداگانه دارد).
@@ -415,6 +415,11 @@ Usage · استفاده: `import { <Export> } from 'next-persian-fonts/<import>'
 | **Changa**<br>چنگا | Eduardo Tunni | `changa` | `changa` | 200–800 variable | OFL-1.1 |
 | **Baloo Bhaijaan 2**<br>بالو بهایجان | Ek Type | `baloo-bhaijaan-2` | `balooBhaijaan2` | 400–800 variable | OFL-1.1 |
 | **Cairo**<br>قاهره | Mohamed Gaber | `cairo` | `cairo` | 200–1000 variable | OFL-1.1 |
+| **Firjar**<br>فرجار | Yazeed Omar | `firjar` | `firjar` | 100–800 variable | OFL-1.1 |
+| **Alyamama**<br>الیمامه | Yazeed Omar | `alyamama` | `alyamama` | 300–900 variable | OFL-1.1 |
+| **Playpen Sans Arabic**<br>پلی‌پن سنس عربی | TypeTogether, Azza Alameddine, Laura Meseguer, Veronika Burian, José Scaglione | `playpen-sans-arabic` | `playpenSansArabic` | 100–800 variable | OFL-1.1 |
+| **Alan Sans**<br>آلن سنس | Raphaël Ronot, Samar Zureik | `alan-sans` | `alanSans` | 300–900 variable | OFL-1.1 |
+| **Google Sans**<br>گوگل سنس | Google | `google-sans` | `googleSans` | 400–700 variable | OFL-1.1 |
 | **Badeen Display**<br>بدین | Hani Adnan | `badeen-display` | `badeenDisplay` | 400 | OFL-1.1 |
 
 ¹ Persian digits (FD): Latin digits are shown as Persian digits.
@@ -434,7 +439,7 @@ Missing a font? Suggest it with the [font request form](https://github.com/amiry
 
 ### Features
 
-- **45 Persian font families**, 64 ready-to-use exports: Vazirmatn, Estedad, Sahel, Samim, Shabnam, Mikhak, Arad, Parastoo, Gandom, Tanha, Vazir Code, Behdad, Nika, Sepehr, Sorena, Ganjnameh, Shahab, Nahid, Normal Sans, Ario, Rooyin, Noqte, Dastkhat, plus 22 Persian-capable Google Fonts (Lalezar, Noto Naskh/Sans/Kufi Arabic, Noto Nastaliq Urdu, Amiri, IBM Plex Sans Arabic, …).
+- **50 Persian font families**, 69 ready-to-use exports: Vazirmatn, Estedad, Sahel, Samim, Shabnam, Mikhak, Arad, Parastoo, Gandom, Tanha, Vazir Code, Behdad, Nika, Sepehr, Sorena, Ganjnameh, Shahab, Nahid, Normal Sans, Ario, Rooyin, Noqte, Dastkhat, plus 27 Persian-capable Google Fonts (Lalezar, Noto Naskh/Sans/Kufi Arabic, Noto Nastaliq Urdu, Amiri, IBM Plex Sans Arabic, Firjar, Google Sans, …).
 - **Fully offline:** font files ship inside the package; your build and site never depend on Google or a CDN.
 - **No layout shift:** loaded with `next/font/local`, preloaded automatically, `font-display: swap`.
 - **Only what you import** ends up in your build (one subpath per font).

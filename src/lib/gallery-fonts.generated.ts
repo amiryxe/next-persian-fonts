@@ -545,6 +545,46 @@ export const cairo = localFont({
   preload: false,
 })
 
+export const firjar = localFont({
+  src: [
+    { path: '../next-persian-fonts/firjar/Firjar-VF.woff2', weight: '100 800', style: 'normal' },
+  ],
+  display: 'swap',
+  preload: false,
+})
+
+export const alyamama = localFont({
+  src: [
+    { path: '../next-persian-fonts/alyamama/Alyamama-VF.woff2', weight: '300 900', style: 'normal' },
+  ],
+  display: 'swap',
+  preload: false,
+})
+
+export const playpenSansArabic = localFont({
+  src: [
+    { path: '../next-persian-fonts/playpen-sans-arabic/PlaypenSansArabic-VF.woff2', weight: '100 800', style: 'normal' },
+  ],
+  display: 'swap',
+  preload: false,
+})
+
+export const alanSans = localFont({
+  src: [
+    { path: '../next-persian-fonts/alan-sans/AlanSans-VF.woff2', weight: '300 900', style: 'normal' },
+  ],
+  display: 'swap',
+  preload: false,
+})
+
+export const googleSans = localFont({
+  src: [
+    { path: '../next-persian-fonts/google-sans/GoogleSans-VF.woff2', weight: '400 700', style: 'normal' },
+  ],
+  display: 'swap',
+  preload: false,
+})
+
 export const badeenDisplay = localFont({
   src: [
     { path: '../next-persian-fonts/badeen-display/BadeenDisplay-Regular.woff2', weight: '400', style: 'normal' },

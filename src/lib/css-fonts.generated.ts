@@ -64,5 +64,10 @@ export const cssFonts: Record<string, { file: string; family: string; className:
   changa: { file: 'changa.css', family: 'Changa', className: 'font-changa', variable: '--font-changa' },
   balooBhaijaan2: { file: 'baloo-bhaijaan-2.css', family: 'Baloo Bhaijaan 2', className: 'font-baloo-bhaijaan-2', variable: '--font-baloo-bhaijaan-2' },
   cairo: { file: 'cairo.css', family: 'Cairo', className: 'font-cairo', variable: '--font-cairo' },
+  firjar: { file: 'firjar.css', family: 'Firjar', className: 'font-firjar', variable: '--font-firjar' },
+  alyamama: { file: 'alyamama.css', family: 'Alyamama', className: 'font-alyamama', variable: '--font-alyamama' },
+  playpenSansArabic: { file: 'playpen-sans-arabic.css', family: 'Playpen Sans Arabic', className: 'font-playpen-sans-arabic', variable: '--font-playpen-sans-arabic' },
+  alanSans: { file: 'alan-sans.css', family: 'Alan Sans', className: 'font-alan-sans', variable: '--font-alan-sans' },
+  googleSans: { file: 'google-sans.css', family: 'Google Sans', className: 'font-google-sans', variable: '--font-google-sans' },
   badeenDisplay: { file: 'badeen-display.css', family: 'Badeen Display', className: 'font-badeen-display', variable: '--font-badeen-display' },
 }
