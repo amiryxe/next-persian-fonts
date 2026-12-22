@@ -2,7 +2,7 @@
 
 > 50 free Persian (Farsi) font families for Next.js, bundled inside the npm package for offline use. Also ships plain CSS for Vite, Astro, Gatsby and HTML.
 
-Package: `next-persian-fonts` v1.5.0
+Package: `next-persian-fonts` v1.6.0
 Demo: https://amiryxe.github.io/next-persian-fonts/
 Repository: https://github.com/amiryxe/next-persian-fonts
 npm: https://www.npmjs.com/package/next-persian-fonts

@@ -1,6 +1,8 @@
 # Changelog
 
-## Unreleased
+## 1.6.0 (2026-12-23)
+
+Nothing changes for existing imports: every existing export, CSS file and generated `next/font` call is the same as in 1.5.0.
 
 ### Added
 - **Firjar** (فرجار) by Yazeed Omar (google/fonts `ofl/firjar` @ ba5b6e5, v2.971), OFL-1.1, variable font (wght 100–800; width axis pinned to normal): `next-persian-fonts/firjar` (`firjar`), plus `css/firjar.css`. Converted to WOFF2 and subset to Arabic + Latin (no Reserved Font Name). Existing exports are unchanged.
@@ -9,6 +11,14 @@
 - **Alan Sans** (آلن سنس) by Raphaël Ronot and Samar Zureik (google/fonts `ofl/alansans` @ ba5b6e5, v1.100), OFL-1.1, variable font (wght 300–900): `next-persian-fonts/alan-sans` (`alanSans`), plus `css/alan-sans.css`. Converted to WOFF2 and subset to Arabic + Latin (no Reserved Font Name). Existing exports are unchanged.
 - **Google Sans** (گوگل سنس) by Google (google/fonts `ofl/googlesans` @ ba5b6e5, v14.000), OFL-1.1, variable font (wght 400–700, plus GRAD and opsz axes): `next-persian-fonts/google-sans` (`googleSans`), plus `css/google-sans.css`. Converted to WOFF2 and subset to Arabic + Latin (no Reserved Font Name). The italic file is omitted because it has no Persian/Arabic letters. Existing exports are unchanged.
 - **Dastkhat** (دستخط) by Dastyar / Alireza Eskandari (dastyar-io/dastkhat-font, v1.220), OFL-1.1, derived from Vazirmatn (OFL) and Roboto (Apache-2.0): `next-persian-fonts/dastkhat` (`dastkhat`, variable wght 100–900, Latin digits) and `dastkhat-fd` (`dastkhatFD`, FaNum Persian digits), plus `css/dastkhat.css` and `css/dastkhat-fd.css`. Shipped as the authors' unmodified WOFF2 from `Webfonts/fonts/`. Existing exports are unchanged.
+
+### Changed
+- README: code blocks in the Persian (RTL) section are wrapped so they render left-to-right on GitHub and npm.
+- Docs: README, demo and `llms.txt` now describe the bundled fonts as local and independent of Google or a CDN.
+- Demo: structured data (JSON-LD), `sitemap.xml`, `robots.txt`, and `llms.txt` / `llms-full.txt` for AI agents and coding assistants.
+- Demo: new emerald «ف» favicon, SVG icon and apple-touch icon, and an npm logo next to npm links.
+
+Now 50 font families, 69 exports.
 
 ## 1.5.0 (2026-10-23)
 
