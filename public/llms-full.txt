@@ -1,6 +1,6 @@
 # next-persian-fonts
 
-> 45 free Persian (Farsi) font families for Next.js, bundled inside the npm package for offline use. Also ships plain CSS for Vite, Astro, Gatsby and HTML.
+> 50 free Persian (Farsi) font families for Next.js, bundled inside the npm package for offline use. Also ships plain CSS for Vite, Astro, Gatsby and HTML.
 
 Package: `next-persian-fonts` v1.5.0
 Demo: https://amiryxe.github.io/next-persian-fonts/
@@ -559,6 +559,46 @@ Designer: Mohamed Gaber · sans-serif · OFL-1.1
 Recommended: `import { cairo } from 'next-persian-fonts/cairo'`
 
 CSS (Vite, Astro, Gatsby, HTML): `import 'next-persian-fonts/css/cairo.css'`
+
+### فرجار — Firjar
+
+Designer: Yazeed Omar · sans-serif · OFL-1.1
+
+Recommended: `import { firjar } from 'next-persian-fonts/firjar'`
+
+CSS (Vite, Astro, Gatsby, HTML): `import 'next-persian-fonts/css/firjar.css'`
+
+### الیمامه — Alyamama
+
+Designer: Yazeed Omar · serif · OFL-1.1
+
+Recommended: `import { alyamama } from 'next-persian-fonts/alyamama'`
+
+CSS (Vite, Astro, Gatsby, HTML): `import 'next-persian-fonts/css/alyamama.css'`
+
+### پلی‌پن سنس عربی — Playpen Sans Arabic
+
+Designer: TypeTogether, Azza Alameddine, Laura Meseguer, Veronika Burian, José Scaglione · sans-serif · OFL-1.1
+
+Recommended: `import { playpenSansArabic } from 'next-persian-fonts/playpen-sans-arabic'`
+
+CSS (Vite, Astro, Gatsby, HTML): `import 'next-persian-fonts/css/playpen-sans-arabic.css'`
+
+### آلن سنس — Alan Sans
+
+Designer: Raphaël Ronot, Samar Zureik · sans-serif · OFL-1.1
+
+Recommended: `import { alanSans } from 'next-persian-fonts/alan-sans'`
+
+CSS (Vite, Astro, Gatsby, HTML): `import 'next-persian-fonts/css/alan-sans.css'`
+
+### گوگل سنس — Google Sans
+
+Designer: Google · sans-serif · OFL-1.1
+
+Recommended: `import { googleSans } from 'next-persian-fonts/google-sans'`
+
+CSS (Vite, Astro, Gatsby, HTML): `import 'next-persian-fonts/css/google-sans.css'`
 
 ### بدین — Badeen Display
 
